@@ -1,8 +1,5 @@
-<h1 align="center">Olá, eu sou o André Luiz 👋</h1>
-
 <p align="center">
-  <b>Ciência de Dados &amp; Inteligência Artificial · PUC Minas · 8º período</b><br>
-  Machine learning · Engenharia de dados · Sistemas distribuídos
+  <img src="assets/banner.svg" alt="André Luiz · Ciência de Dados e Inteligência Artificial · PUC Minas · 8º período" width="100%">
 </p>
 
 <p align="center">

@@ -1,6 +1,6 @@
 # Olá, eu sou o André Luiz 👋
 
-Estudante de **Ciência da Computação na PUC Minas**, focado em **engenharia de dados** e **sistemas distribuídos**.
+Estudante do 8° período de **Ciência de Dados & Inteligência Artificial na PUC Minas**, focado em **engenharia de dados** e **sistemas distribuídos**.
 Gosto de projetos que sobem com um comando, têm arquitetura documentada e resultados que dá para reproduzir.
 
 ### 🔧 O que eu uso

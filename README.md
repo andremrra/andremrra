@@ -1,11 +1,15 @@
 # Olá, eu sou o André Luiz 👋
 
-Estudante do 8° período de **Ciência de Dados & Inteligência Artificial na PUC Minas**, focado em **engenharia de dados** e **sistemas distribuídos**.
+Estudante do 8° período de **Ciência de Dados & Inteligência Artificial na PUC Minas**, focado em **machine learning**, **engenharia de dados** e **sistemas distribuídos**.
 Gosto de projetos que sobem com um comando, têm arquitetura documentada e resultados que dá para reproduzir.
 
 ### 🔧 O que eu uso
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
@@ -23,7 +27,7 @@ Gosto de projetos que sobem com um comando, têm arquitetura documentada e resul
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [**SDCN**](https://github.com/PGrojpen/SDCN) | Plataforma distribuída de inferência de ML em microsserviços: gateway com JWT, retry e circuit breaker, processamento assíncrono em lote, autoscaling no Kubernetes e observabilidade completa (métricas e traces). Projeto em grupo. | FastAPI, Kubernetes, RabbitMQ, Redis, PostgreSQL, Prometheus, Grafana, Jaeger |
+| [**SDCN**](https://github.com/PGrojpen/SDCN) | Plataforma distribuída de inferência de ML (classificação de sentimento com scikit-learn) em microsserviços: gateway com JWT, retry e circuit breaker, processamento assíncrono em lote, autoscaling no Kubernetes e observabilidade completa (métricas e traces). Projeto em grupo. | scikit-learn, FastAPI, Kubernetes, RabbitMQ, Redis, PostgreSQL, Prometheus, Grafana, Jaeger |
 | [**Plataforma IoT Industrial**](https://github.com/andremrra/projeto-iot-dados) | Ingestão de sensores em tempo real e lakehouse Bronze/Silver/Gold, com pipelines orquestrados e dashboards. | Kafka, Spark, Airflow, MinIO, MongoDB, PostgreSQL, Metabase |
 | [**GA adaptativo na função Jump**](https://github.com/andremrra/projeto_otimizacoes) | Algoritmo genético com taxa de mutação adaptativa: 76,3% de acerto do ótimo contra 67,4% do GA tradicional, em 7.500 execuções. | Python |
 | [**Quicksort: estudo comparativo**](https://github.com/andremrra/quicksort-tp) | Três versões do Quicksort em C com benchmark, contagem de comparações e gráficos reproduzíveis. | C, Python |

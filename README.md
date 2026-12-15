@@ -1,34 +1,94 @@
-# Olá, eu sou o André Luiz 👋
+<h1 align="center">Olá, eu sou o André Luiz 👋</h1>
 
-Estudante do 8° período de **Ciência de Dados & Inteligência Artificial na PUC Minas**, focado em **machine learning**, **engenharia de dados** e **sistemas distribuídos**.
-Gosto de projetos que sobem com um comando, têm arquitetura documentada e resultados que dá para reproduzir.
+<p align="center">
+  <b>Ciência de Dados &amp; Inteligência Artificial · PUC Minas · 8º período</b><br>
+  Machine learning · Engenharia de dados · Sistemas distribuídos
+</p>
 
-### 🔧 O que eu uso
+<p align="center">
+  <i>Gosto de projetos que sobem com um comando, têm arquitetura documentada e resultados que dá para reproduzir.</i>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?logo=apachespark&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
+<br>
 
-### 🚀 Projetos em destaque
+<h2 align="center">🧠 Stack</h2>
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [**SDCN**](https://github.com/PGrojpen/SDCN) | Plataforma distribuída de inferência de ML (classificação de sentimento com scikit-learn) em microsserviços: gateway com JWT, retry e circuit breaker, processamento assíncrono em lote, autoscaling no Kubernetes e observabilidade completa (métricas e traces). Projeto em grupo. | scikit-learn, FastAPI, Kubernetes, RabbitMQ, Redis, PostgreSQL, Prometheus, Grafana, Jaeger |
-| [**Plataforma IoT Industrial**](https://github.com/andremrra/projeto-iot-dados) | Ingestão de sensores em tempo real e lakehouse Bronze/Silver/Gold, com pipelines orquestrados e dashboards. | Kafka, Spark, Airflow, MinIO, MongoDB, PostgreSQL, Metabase |
-| [**GA adaptativo na função Jump**](https://github.com/andremrra/projeto_otimizacoes) | Algoritmo genético com taxa de mutação adaptativa: 76,3% de acerto do ótimo contra 67,4% do GA tradicional, em 7.500 execuções. | Python |
-| [**Quicksort: estudo comparativo**](https://github.com/andremrra/quicksort-tp) | Três versões do Quicksort em C com benchmark, contagem de comparações e gráficos reproduzíveis. | C, Python |
-| [**Métricas Educacionais**](https://github.com/andremrra/proj-sistema-metricas-educacionais) | App que estima o risco de reprovação e evasão de alunos (ODS 4). | Python, Streamlit |
+<p align="center"><b>Machine learning e dados</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+</p>
+
+<p align="center"><b>Engenharia de dados</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka">
+  <img src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Spark">
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+</p>
+
+<p align="center"><b>Sistemas distribuídos e nuvem</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana">
+</p>
+
+<br>
+
+<h2 align="center">🚀 Projetos em destaque</h2>
+
+<table>
+  <tr>
+    <td colspan="2">
+      <h3><a href="https://github.com/PGrojpen/SDCN">⭐ SDCN · Inferência de ML distribuída</a></h3>
+      Classificação de sentimento de avaliações com scikit-learn, servida em microsserviços: gateway com JWT, retry e circuit breaker, lotes assíncronos via fila, autoscaling no Kubernetes e observabilidade completa com métricas e traces. Projeto em grupo.
+      <br><br>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+      <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/andremrra/projeto-iot-dados">🏭 Plataforma IoT Industrial</a></h3>
+      Sensores em tempo real, lakehouse Bronze/Silver/Gold, pipelines orquestrados e dashboards.
+      <br><br>
+      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
+      <img src="https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Spark">
+      <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/andremrra/projeto_otimizacoes">🧬 GA adaptativo na função Jump</a></h3>
+      Taxa de mutação adaptativa: <b>76,3%</b> de acerto do ótimo contra 67,4% do GA tradicional, em 7.500 execuções.
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/andremrra/quicksort-tp">⚡ Quicksort: estudo comparativo</a></h3>
+      Três versões do Quicksort em C com benchmark, contagem de comparações e gráficos reproduzíveis.
+      <br><br>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/andremrra/proj-sistema-metricas-educacionais">🎓 Métricas Educacionais</a></h3>
+      App que estima o risco de reprovação e evasão de alunos (ODS 4).
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+    </td>
+  </tr>
+</table>
